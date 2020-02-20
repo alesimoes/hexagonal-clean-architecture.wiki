@@ -12,6 +12,7 @@ So the developer will be able to easily find the code that should be changed or 
 
 ### Structure
 In the use case's folder structure we establish the borders and consequently put everything related to that border inside the folder.
+
 ![code](https://github.com/alesimoes/hexagonal-clean-architecture/blob/master/docs/UseCasePath.png)
 
 ## Ports and Adapters 
