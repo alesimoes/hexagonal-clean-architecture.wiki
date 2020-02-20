@@ -10,5 +10,15 @@ So the developer will be able to easily find the code that should be changed or 
 ![usecase](https://github.com/alesimoes/hexagonal-clean-architecture/blob/master/docs/UseCase%20hexagonal.jpg)
 ![code](https://github.com/alesimoes/hexagonal-clean-architecture/blob/master/docs/UseCaseCodeExample.png)
 
-## Ports and Adapters
+### Structure
 In the use case's folder structure we establish the borders and consequently put everything related to that border inside the folder.
+![code](https://github.com/alesimoes/hexagonal-clean-architecture/blob/master/docs/UseCasePath.png)
+
+## Ports and Adapters 
+The ports allow the application of communication with the external world in an abstract way.
+
+Adapters are the concrete implementation of the port.
+The example of the input adapter follows. It provides the necessary data for the Use case to perform an action and validates the input before reaching the use case.
+The interface IUseCaseInput is the port and BuyStockInput is the adapter
+
+`public sealed class BuyStockInput : IUseCaseInput`
