@@ -19,7 +19,9 @@ In the use case's folder structure we establish the borders and consequently put
 The ports allow the application of communication with the external world in an abstract way.
 
 Adapters are the concrete implementation of the port.
+
 The example of the input adapter follows. It provides the necessary data for the Use case to perform an action and validates the input before reaching the use case.
+
 The interface IUseCaseInput is the port and BuyStockInput is the adapter
 
 `public sealed class BuyStockInput : IUseCaseInput`
